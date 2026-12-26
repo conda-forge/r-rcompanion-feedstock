@@ -3,7 +3,7 @@
 
 package:
   name: r-rcompanion
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 50b8700f68789e8a837a68ee2aa9469403f9d46c1807619d523bc17597a2eeec
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
